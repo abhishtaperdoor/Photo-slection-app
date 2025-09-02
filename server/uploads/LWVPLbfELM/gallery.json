@@ -1,0 +1,28 @@
+{
+  "id": "LWVPLbfELM",
+  "title": "hey",
+  "clientName": "rahul",
+  "createdAt": "2025-09-01T17:08:56.418Z",
+  "images": [
+    {
+      "filename": "1756746545817-M2.jpg",
+      "url": "/public/galleries/LWVPLbfELM/1756746545817-M2.jpg"
+    },
+    {
+      "filename": "1756746546076-mit_campus.JPG",
+      "url": "/public/galleries/LWVPLbfELM/1756746546076-mit_campus.JPG"
+    },
+    {
+      "filename": "1756746546128-rain_rythm1.jpg",
+      "url": "/public/galleries/LWVPLbfELM/1756746546128-rain_rythm1.jpg"
+    },
+    {
+      "filename": "1756746546169-rain_rythm2.jpg",
+      "url": "/public/galleries/LWVPLbfELM/1756746546169-rain_rythm2.jpg"
+    }
+  ],
+  "selected": [
+    "1756746546076-mit_campus.JPG",
+    "1756746546128-rain_rythm1.jpg"
+  ]
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Choose Your Photos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1 id="galleryTitle">Choose Your Photos</h1>
+    <p id="clientNote"></p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="toolbar">
+        <button id="selectAll">Select All</button>
+        <button id="clearAll">Clear All</button>
+        <button id="submitSelection">Submit Selection</button>
+        <span id="count"></span>
+      </div>
+      <div id="grid" class="grid"></div>
+      <p id="saveStatus"></p>
+    </section>
+  </main>
+
+  <script src="gallery.js"></script>
+</body>
+</html>

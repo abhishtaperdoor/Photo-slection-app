@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Photo Select – Admin</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Photo Selector</h1>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Create a Gallery</h2>
+      <form id="createForm">
+        <label>Title <input type="text" name="title" placeholder="Wedding – Sneak Peek" required /></label>
+        <label>Client Name <input type="text" name="clientName" placeholder="Rahul / Sneha" /></label>
+        <button type="submit">Create</button>
+      </form>
+      <div id="links" class="hidden">
+        <p><strong>Share link (send to client):</strong> <a id="shareLink" target="_blank" rel="noopener"></a></p>
+        <p><strong>Admin link:</strong> <a id="adminLink" target="_blank" rel="noopener"></a></p>
+      </div>
+    </section>
+
+    <section class="card hidden" id="uploadSection">
+      <h2>Upload Photos to this Gallery</h2>
+      <form id="uploadForm">
+        <input type="file" id="images" name="images" accept="image/*" multiple required />
+        <button type="submit">Upload</button>
+      </form>
+      <p id="uploadStatus"></p>
+      <div id="thumbs" class="grid"></div>
+    </section>
+
+    <section class="card hidden" id="selectionSection">
+  <h2>Client’s Selection</h2>
+  <p id="selectionNote">No photos selected yet.</p>
+  <div id="selectedThumbs" class="grid"></div>
+  <p>
+    <a id="downloadZip" class="hidden" target="_blank">⬇️ Download Selected (ZIP)</a>
+  </p>
+</section>
+
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

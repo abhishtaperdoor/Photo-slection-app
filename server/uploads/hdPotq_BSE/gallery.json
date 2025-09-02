@@ -1,0 +1,28 @@
+{
+  "id": "hdPotq_BSE",
+  "title": "sneak  peek",
+  "clientName": "rahul",
+  "createdAt": "2025-09-01T17:06:46.834Z",
+  "images": [
+    {
+      "filename": "1756746422896-M2.jpg",
+      "url": "/public/galleries/hdPotq_BSE/1756746422896-M2.jpg"
+    },
+    {
+      "filename": "1756746423169-mit_campus.JPG",
+      "url": "/public/galleries/hdPotq_BSE/1756746423169-mit_campus.JPG"
+    },
+    {
+      "filename": "1756746423238-rain_rythm1.jpg",
+      "url": "/public/galleries/hdPotq_BSE/1756746423238-rain_rythm1.jpg"
+    },
+    {
+      "filename": "1756746423305-rain_rythm2.jpg",
+      "url": "/public/galleries/hdPotq_BSE/1756746423305-rain_rythm2.jpg"
+    }
+  ],
+  "selected": [
+    "1756746422896-M2.jpg",
+    "1756746423238-rain_rythm1.jpg"
+  ]
+}
